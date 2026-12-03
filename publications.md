@@ -2,7 +2,7 @@
 title: "Publications"
 description: "Peer-reviewed publications and book chapters by Anne-Sophie Dubarry."
 permalink: /publications/
-class: publications
+class: biblio
 ---
 
 <!--

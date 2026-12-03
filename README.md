@@ -38,6 +38,8 @@ Every page lives at the site root as a Markdown file with a small YAML header
 - **Publications**: `publications.md` — the formatting convention (one entry =
   title / authors / journal, years as `### YYYY`) is documented in the comment
   at the top of the file
+- **Resources** (talks, workshops): `resources.md` — same layout and convention as
+  the publications, documented at the top of the file
 - **Navigation menu**: `_data/navigation.yml`
 - **Site-wide details** (contact, logo, affiliation): `_data/site.yml`
 - **Images**: `assets/images/`

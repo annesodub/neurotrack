@@ -404,10 +404,10 @@ blockquote {
   .affiliations img { height: calc(var(--logo-h, 56px) * 0.8); }
 }
 
-/* --- Publications --- */
-.publications .pub-nav { font-size: 15px; color: #888; margin-bottom: 0.5em; }
+/* --- Publications & Resources (class: biblio) --- */
+.biblio .pub-nav { font-size: 15px; color: #888; margin-bottom: 0.5em; }
 
-.publications .entry-content h2 {
+.biblio .entry-content h2 {
   clear: both;
   margin: 1.8em 0 0.2em;
   padding-bottom: 0.3em;
@@ -418,7 +418,7 @@ blockquote {
   border-bottom: 1px solid var(--color-border);
 }
 
-.publications .entry-content h3 {
+.biblio .entry-content h3 {
   clear: both;
   float: left;
   width: 72px;
@@ -427,40 +427,43 @@ blockquote {
   color: var(--color-link);
 }
 
-.publications .entry-content h3 + ul {
+.biblio .entry-content h3 + ul {
   list-style: none;
   margin: 0 0 0 96px;
   padding: 0;
   border-top: 1px solid var(--color-border);
 }
-.publications .entry-content h2 + h3 + ul { border-top: 0; }
+.biblio .entry-content h2 + h3 + ul { border-top: 0; }
 
-.publications .entry-content h3 + ul > li {
+.biblio .entry-content h3 + ul > li {
   margin: 0;
   padding: 16px 0;
   border-bottom: 1px solid #f0f0f0;
 }
-.publications .entry-content h3 + ul > li:last-child { border-bottom: 0; }
+.biblio .entry-content h3 + ul > li:last-child { border-bottom: 0; }
 
-.publications .entry-content h3 + ul p {
+.biblio .entry-content h3 + ul > li,
+.biblio .entry-content h3 + ul > li > p {
   margin: 0;
   font-size: 15.5px;
   line-height: 1.55;
   color: #666;
 }
 /* Title (first bold item of the entry) */
-.publications .entry-content h3 + ul p > strong:first-child {
+.biblio .entry-content h3 + ul > li > strong:first-child,
+.biblio .entry-content h3 + ul > li > p > strong:first-child {
   font-size: 18px;
   line-height: 1.35;
   color: var(--color-heading);
 }
 /* Own name in the author list */
-.publications .entry-content h3 + ul p > strong:not(:first-child) { color: var(--color-heading); }
+.biblio .entry-content h3 + ul > li > strong:not(:first-child),
+.biblio .entry-content h3 + ul > li > p > strong:not(:first-child) { color: var(--color-heading); }
 /* Journal / book */
-.publications .entry-content h3 + ul em { color: #333; }
+.biblio .entry-content h3 + ul em { color: #333; }
 
-/* DOI badge */
-.publications .entry-content a[href*="doi.org"] {
+/* Link badges (DOI, Slides, PDF…) */
+.biblio .entry-content h3 + ul > li a {
   display: inline-block;
   padding: 0 7px;
   font-size: 12px;
@@ -471,11 +474,11 @@ blockquote {
   border-radius: var(--radius);
   vertical-align: 1px;
 }
-.publications .entry-content a[href*="doi.org"]:hover { background: var(--color-link); color: #fff; }
+.biblio .entry-content h3 + ul > li a:hover { background: var(--color-link); color: #fff; }
 
 @media (max-width: 640px) {
-  .publications .entry-content h3 { float: none; width: auto; margin: 22px 0 4px; }
-  .publications .entry-content h3 + ul { margin-left: 0; }
+  .biblio .entry-content h3 { float: none; width: auto; margin: 22px 0 4px; }
+  .biblio .entry-content h3 + ul { margin-left: 0; }
 }
 
 /* --- MIA page / link cards --- */
