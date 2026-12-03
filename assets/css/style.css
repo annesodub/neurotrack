@@ -283,7 +283,43 @@ blockquote {
 .profile__info p { font-size: 20px; margin: 0 0 0.6em; }
 .profile__info p:last-child { font-size: 18px; margin-bottom: 0; }
 
-.partner-logo { width: 123px; height: auto; }
+/* Logo rows (roles + institutions) */
+.logo-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 36px;
+  margin: 1.2em 0;
+}
+.logo-row a { display: inline-flex; align-items: center; }
+.logo-row img { display: block; width: auto; border-radius: 0; }
+.logo-row--roles img { height: 110px; }
+
+.logo-row--institutions {
+  padding-top: 1.4em;
+  border-top: 1px solid var(--color-border);
+}
+.logo-row--institutions img { height: 56px; }
+
+.logo-text {
+  flex-direction: column;
+  justify-content: center;
+  height: 56px;
+  padding: 0 14px;
+  border: 2px solid var(--color-heading);
+  color: var(--color-heading);
+  line-height: 1.05;
+}
+.logo-text strong { font-size: 24px; letter-spacing: 0.06em; }
+.logo-text span { font-size: 12px; letter-spacing: 0.08em; }
+.logo-text:hover { background: var(--color-heading); color: #fff; }
+
+@media (max-width: 640px) {
+  .logo-row--roles img { height: 90px; }
+  .logo-row--institutions img { height: 44px; }
+  .logo-text { height: 44px; }
+  .logo-text strong { font-size: 19px; }
+}
 
 @media (max-width: 640px) {
   .profile { grid-template-columns: 1fr; gap: 18px; }
