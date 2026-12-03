@@ -41,6 +41,12 @@ class: biblio
 
 ## Oral communications
 
+### 2026
+
+- **BIDSification of EEG data: the CRPN way**\\
+  *EEG101 meeting at the OHBM Brainhack*, Bordeaux\\
+  Talk · [Slides]({{ site.baseurl }}/assets/docs/BIDS_OHBM-Brainhack_2026.pdf)
+
 ### 2018
 
 - **EEG haute-densité : technique et application**\\
