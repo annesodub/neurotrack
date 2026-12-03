@@ -1,0 +1,15 @@
+<footer class="site-info" role="contentinfo">
+  <div class="grid-container site-info__inner">
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <ul>
+        {% for item in site.data.navigation.footer %}
+        <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    <p class="copyright">
+      © {{ site.data.site.copyright_start }}–{{ 'now' | date: "%Y" }} {{ site.data.site.title }} ·
+      <a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a>
+    </p>
+  </div>
+</footer>

@@ -1,0 +1,33 @@
+<header class="site-header" role="banner">
+  <div class="grid-container site-header__inner">
+    <a class="site-logo" href="{{ '/' | relative_url }}" rel="home" title="{{ site.data.site.title }}">
+      <img src="{{ site.data.site.logo | relative_url }}" alt="{{ site.data.site.logo_alt }}" class="site-logo__img">
+    </a>
+  </div>
+</header>
+
+<nav class="main-navigation" role="navigation" aria-label="Main navigation">
+  <div class="grid-container">
+    <button class="menu-toggle" aria-expanded="false" aria-controls="primary-menu">
+      <span class="menu-toggle__bar" aria-hidden="true"></span>
+      <span class="menu-toggle__label">Menu</span>
+    </button>
+    <ul id="primary-menu" class="main-nav">
+      {% for item in site.data.navigation.main %}
+      <li class="menu-item{% if item.children %} menu-item--has-children{% endif %}{% if page.url == item.url %} current-menu-item{% endif %}">
+        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+        {% if item.children %}
+        <button class="submenu-toggle" aria-expanded="false" aria-label="Open {{ item.title }} submenu"></button>
+        <ul class="sub-menu">
+          {% for child in item.children %}
+          <li class="menu-item{% if page.url == child.url %} current-menu-item{% endif %}">
+            <a href="{{ child.url | relative_url }}">{{ child.title }}</a>
+          </li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</nav>

@@ -1,0 +1,28 @@
+title: "A.-Sophie Dubarry"
+tagline: "Research Engineer PhD — Neurophysiology"
+description: >
+  Personal site of Anne-Sophie Dubarry, CNRS research engineer developing methods
+  and tools to analyse neurophysiological data: intracerebral EEG, surface EEG and MEG.
+
+url: "https://annesodub.github.io"
+
+logo: "/assets/images/cropped-logoEntete_noText-1.png"
+logo_alt: "A.-Sophie Dubarry"
+
+# Contact
+email: "anne-sophie.dubarry@univ-amu.fr"
+phone: "+33 (0)4 13 55 09 14"
+
+# Affiliation
+lab_name: "Centre de Recherche en Psychologie et Neurosciences (UMR 7077)"
+lab_url: "https://crpn.univ-amu.fr/"
+institution: "CNRS & Université Aix-Marseille, ILCB"
+
+# External links
+github_url: "https://github.com/MIA-iEEG/mia"
+cuttingeeg_url: "https://cuttingeeg.org/"
+
+# Optional Google Analytics (leave blank to disable)
+ga_measurement_id: ""
+
+copyright_start: 2018

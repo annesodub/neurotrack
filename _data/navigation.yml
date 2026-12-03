@@ -1,0 +1,49 @@
+main:
+  - title: "Introduction"
+    url: "/"
+
+  - title: "MIA"
+    url: "/mia/"
+    children:
+      - title: "Installation"
+        url: "/mia/installation/"
+      - title: "Tutorials"
+        url: "/mia/tutorials/"
+      - title: "Courses"
+        url: "/mia/courses/"
+      - title: "Shared dataset"
+        url: "/mia/shared-dataset/"
+
+  - title: "Lab"
+    url: "/lab/"
+    children:
+      - title: "EEG"
+        url: "/lab/eeg/"
+      - title: "CRPN DataClub"
+        url: "/lab/eeg/crpn-dataclub/"
+      - title: "Auditory Stimulation"
+        url: "/lab/eeg/auditory/"
+      - title: "Mobility"
+        url: "/lab/eeg/mobility/"
+      - title: "Eyetrack"
+        url: "/lab/eyetrack/"
+      - title: "EyeClub"
+        url: "/lab/eyetrack/eyeclub/"
+
+  - title: "Resources"
+    url: "/resources/"
+
+  - title: "Publications"
+    url: "/publications/"
+
+footer:
+  - title: "Introduction"
+    url: "/"
+  - title: "MIA"
+    url: "/mia/"
+  - title: "Lab"
+    url: "/lab/"
+  - title: "Resources"
+    url: "/resources/"
+  - title: "Publications"
+    url: "/publications/"
