@@ -266,6 +266,30 @@ blockquote {
 /* Home page tweaks */
 .entry--home .entry-content h2:first-of-type { margin-top: 0; }
 
+/* Profile block: photo (254px, as on neurotrack.fr) beside contact details */
+.profile {
+  display: grid;
+  grid-template-columns: 254px 1fr;
+  gap: 32px;
+  align-items: center;
+  margin-bottom: 1.6em;
+}
+.profile > p { margin: 0; }
+.profile__photo {
+  width: 254px;
+  height: auto;
+  display: block;
+}
+.profile__info p { font-size: 20px; margin: 0 0 0.6em; }
+.profile__info p:last-child { font-size: 18px; margin-bottom: 0; }
+
+.partner-logo { width: 123px; height: auto; }
+
+@media (max-width: 640px) {
+  .profile { grid-template-columns: 1fr; gap: 18px; }
+  .profile__photo { width: 200px; }
+}
+
 /* --- Seminars (CRPN DataClub) --- */
 .seminar-list { margin-top: 1.6em; }
 
