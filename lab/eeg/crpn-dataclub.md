@@ -8,6 +8,16 @@ Animation scientifique sur l’analyse des données : du développement de méth
 
 * * *
 
+#### Jeudi 22 Octobre 2026 (16h – Salle des Voutes, CRPN)
+
+**David Meunier** Centre IRM | CERIMED de l’Institut des Neurosciences de la Timone (INT) nous présente: « Le versioning, c’est quoi ? Pourquoi, comment, et sur quoi? » _[[Slides]({{ site.baseurl }}/assets/docs/Pres_Versionning_dataClub_CRPN_2026.pdf)]_
+
+Suivi d’échanges autour des pratiques et besoins au CRPN.
+
+![]({{ site.baseurl }}/assets/images/CRPN-data-club-poster-2.png)
+
+_Organisé par A.-Sophie Dubarry_ , _L. Spieser_ ,_M. Dieudonné_
+
 #### Jeudi 2 Juillet 2026 (16h – Salle des Voutes, CRPN)
 
 **Daniel Brady** University of Sheffield, [#EEGManyLabs](https://eegmanylabs.org/) initiative) presents us on _Curating legacy resting-state EEG datasets using RS-BIDSify [[Slides]({{ site.baseurl }}/assets/docs/EEG101-AMU-presentation_logo.pdf)]_
