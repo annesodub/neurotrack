@@ -404,6 +404,80 @@ blockquote {
   .affiliations img { height: calc(var(--logo-h, 56px) * 0.8); }
 }
 
+/* --- Publications --- */
+.publications .pub-nav { font-size: 15px; color: #888; margin-bottom: 0.5em; }
+
+.publications .entry-content h2 {
+  clear: both;
+  margin: 1.8em 0 0.2em;
+  padding-bottom: 0.3em;
+  font-size: 15px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #888;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.publications .entry-content h3 {
+  clear: both;
+  float: left;
+  width: 72px;
+  margin: 18px 0 0;
+  font-size: 20px;
+  color: var(--color-link);
+}
+
+.publications .entry-content h3 + ul {
+  list-style: none;
+  margin: 0 0 0 96px;
+  padding: 0;
+  border-top: 1px solid var(--color-border);
+}
+.publications .entry-content h2 + h3 + ul { border-top: 0; }
+
+.publications .entry-content h3 + ul > li {
+  margin: 0;
+  padding: 16px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+.publications .entry-content h3 + ul > li:last-child { border-bottom: 0; }
+
+.publications .entry-content h3 + ul p {
+  margin: 0;
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: #666;
+}
+/* Title (first bold item of the entry) */
+.publications .entry-content h3 + ul p > strong:first-child {
+  font-size: 18px;
+  line-height: 1.35;
+  color: var(--color-heading);
+}
+/* Own name in the author list */
+.publications .entry-content h3 + ul p > strong:not(:first-child) { color: var(--color-heading); }
+/* Journal / book */
+.publications .entry-content h3 + ul em { color: #333; }
+
+/* DOI badge */
+.publications .entry-content a[href*="doi.org"] {
+  display: inline-block;
+  padding: 0 7px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.6;
+  border: 1px solid var(--color-link);
+  border-radius: var(--radius);
+  vertical-align: 1px;
+}
+.publications .entry-content a[href*="doi.org"]:hover { background: var(--color-link); color: #fff; }
+
+@media (max-width: 640px) {
+  .publications .entry-content h3 { float: none; width: auto; margin: 22px 0 4px; }
+  .publications .entry-content h3 + ul { margin-left: 0; }
+}
+
 /* --- Seminars (CRPN DataClub) --- */
 .seminar-list { margin-top: 1.6em; }
 

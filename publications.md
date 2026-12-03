@@ -1,134 +1,210 @@
 ---
 title: "Publications"
-description: "Peer-reviewed publications and conference presentations by A.-Sophie Dubarry."
+description: "Peer-reviewed publications and book chapters by Anne-Sophie Dubarry."
 permalink: /publications/
+class: publications
 ---
 
-2025
+<!--
+==========================================================================
+ HOW TO EDIT THIS PAGE
+==========================================================================
 
-  * Revealing the co-existence of written and spoken language coding neural populations in the visual word form area. _Imaging Neuroscience._ 2025\. Wang S, Dubarry AS, Chanoine V, Sein J, Anton JL, Nazarian B, et al.
+ Sections:   "## Journal articles" and "## Book chapters".
+ Years:      one "### YYYY" heading per year, newest first.
+ Entries:    one list item per publication, on three lines, in this order:
 
-  * Learning to read transforms phonological into phonographic representations. _Scientific Report_ **15** , 5398 (2025)Pattamadilok, C., Wang, S., Bolger, D. & Dubarry, A.-S.
+   - **Title in sentence case**\\
+     Author1 AB, **Dubarry A-S**, Author3 C, et al.\\
+     *Journal Name*, volume(issue), first–last · [DOI](https://doi.org/10.xxxx/xxxxx)
 
-    
-    
-    2023
+ Conventions
+   - Line 1 — title in **bold**, sentence case (only the first word, proper
+     nouns and acronyms capitalised). No final full stop.
+   - Line 2 — authors as "Surname Initials" separated by commas
+     (e.g. "Liégeois-Chauvel C", "Alario F-X"). Your own name is always
+     written **Dubarry A-S**, in bold. Long lists may end with "et al.".
+   - Line 3 — journal in *italics*, then volume(issue), then pages with an
+     en dash (–). For online-only journals use the article number instead
+     of pages. Add " · [DOI](https://doi.org/…)" when a DOI exists.
+   - Book chapters: line 3 is
+       In: Editor I (ed.), *Book Title*, pages. Publisher, City
+   - Lines 1 and 2 MUST end with two backslashes (\\): they force the
+     line breaks. Indent lines 2 and 3 with two spaces.
+   - The year is given by the "### YYYY" heading: do not repeat it.
 
-  * What Are the Promises and Challenges of simultaneous MEG and Intracranial Recordings? in _Intracranial EEG_ (ed. Axmacher, N.) 199–216 (Springer International Publishing, Cham, 2023). [[doi]](http://10.1007/978-3-031-20910-9_13). Dubarry, A.-S., Mosher, J. C., Dalal, S. S. & Bénar, C. G.
+ The visual style (year column, spacing, DOI badge) is in
+ assets/css/style.css, section "Publications".
+==========================================================================
+-->
 
-    
-    
-    2022
+[Journal articles](#journal-articles) · [Book chapters](#book-chapters)
+{: .pub-nav}
 
-  * An open-source toolbox for Multi-patient Intracranial EEG Analysis (MIA). **_NeuroImage,_** 2022;257:119251. [[doi]](https://doi.org/10.1016/j.neuroimage.2022.119251) Dubarry A-S, Liégeois-Chauvel C, Trébuchon A, Bénar C, Alario F-X.
+## Journal articles
 
-  * Inter‐individual variability in dorsal stream dynamics during word production. **_European Journal of Neuroscience,_** _56_(7):5070-5089. [[doi]](https://doi.org/10.1111/ejn.15807) Liégeois‐Chauvel C, Dubarry A, Wang I, Chauvel P, Gonzalez‐Martinez JA, Alario F ‐Xavier.
+### 2025
 
-  * Advances in human intracranial electroencephalography research, guidelines and good practices. **_Neuroimage_** , _Mar:119056_. [[doi] ](https://doi.org/10.1016/j.neuroimage.2022.119438)Mercier MR, Dubarry A-S, Tadel F, Avanzini P, Axmacher N, Cellier D, Vecchio MD, Hamilton LS, Hermes D, Kahana MJ, et al.
+- **Revealing the co-existence of written and spoken language coding neural populations in the visual word form area**\\
+  Wang S, **Dubarry A-S**, Chanoine V, Sein J, Anton J-L, Nazarian B, Mercier MR, Trébuchon A, Pattamadilok C\\
+  *Imaging Neuroscience*
 
-  * Good Scientific Practice in MEEG Research: Progress and Perspectives. **_Neuroimage_** , _Mar:119056._ [[doi] ](https://doi.org/10.1016/j.neuroimage.2022.119056)Niso G, Krol LR, Combrisson E, Dubarry A-S, Elliott MA, François C, Héjja-Brichard Y, Herbst SK, Jerbi K, Kovic V, et al.
+- **Learning to read transforms phonological into phonographic representations**\\
+  Pattamadilok C, Wang S, Bolger D, **Dubarry A-S**\\
+  *Scientific Reports*, 15, 5398
 
-  * Graph theoretical analysis reveals the functional role of the left ventral occipito-temporal cortex in speech processing.  **_Scientific Reports_** _12_(1):20028. [[doi] ](http://10.1038/s41598-022-24056-1)Wang S, Planton S, Chanoine V, Sein J, Anton J-L, Nazarian B, Dubarry A-S, Pallier C, Pattamadilok C.
+### 2022
 
-    
-    
-    2019
+- **An open-source toolbox for Multi-patient Intracranial EEG Analysis (MIA)**\\
+  **Dubarry A-S**, Liégeois-Chauvel C, Trébuchon A, Bénar CG, Alario F-X\\
+  *NeuroImage*, 257, 119251 · [DOI](https://doi.org/10.1016/j.neuroimage.2022.119251)
 
-  * Cortical Dynamics of Semantic Priming and Interference during Word Production : An Intracerebral Study.**_Journal of Cognitive Neuroscience_** , _31_(7), 978–1001. [[doi] ](https://doi.org/10.1162/jocn)Anders, R., Llorens, A., Dubarry, A., Trébuchon, A., Liégeois-chauvel, C., & Alario, F.
+- **Inter-individual variability in dorsal stream dynamics during word production**\\
+  Liégeois-Chauvel C, **Dubarry A-S**, Wang I, Chauvel P, Gonzalez-Martinez JA, Alario F-X\\
+  *European Journal of Neuroscience*, 56(7), 5070–5089 · [DOI](https://doi.org/10.1111/ejn.15807)
 
-  * Grammatical class modulates the (left) inferior frontal gyrus within 100 milliseconds when syntactic context is predictive. **_Scientific Reports_** , _9_(1), 4830. [[doi] ](https://doi.org/10.1038/s41598-019-41376-x)Strijkers, K., Chanoine, V., Munding, D., Dubarry, A.-S., Trébuchon, A., Badier, J.-M., & Alario, F.-X.
+- **Advances in human intracranial electroencephalography research, guidelines and good practices**\\
+  Mercier MR, **Dubarry A-S**, Tadel F, Avanzini P, Axmacher N, Cellier D, Del Vecchio M, Hamilton LS, Hermes D, Kahana MJ, et al.\\
+  *NeuroImage*, 260, 119438 · [DOI](https://doi.org/10.1016/j.neuroimage.2022.119438)
 
-  * Brain and Cognition Motor resonance during linguistic processing as shown by EEG in a naturalistic VR environment. **_Brain and Cognition_** , _134_(May), 44–57. [[doi]](https://doi.org/10.1016/j.bandc.2019.05.003) Zappa, A., Bolger, D., Pergandi, J., Mallet, P., Dubarry, A.-S., Mestre, D., & Fenck-Mestre, C. (2019).
+- **Good scientific practice in MEEG research: progress and perspectives**\\
+  Niso G, Krol LR, Combrisson E, **Dubarry A-S**, Elliott MA, François C, Héjja-Brichard Y, Herbst SK, Jerbi K, Kovic V, et al.\\
+  *NeuroImage*, 257, 119056 · [DOI](https://doi.org/10.1016/j.neuroimage.2022.119056)
 
-    
-    
-    2017
+- **Graph theoretical analysis reveals the functional role of the left ventral occipito-temporal cortex in speech processing**\\
+  Wang S, Planton S, Chanoine V, Sein J, Anton J-L, Nazarian B, **Dubarry A-S**, Pallier C, Pattamadilok C\\
+  *Scientific Reports*, 12(1), 20028 · [DOI](https://doi.org/10.1038/s41598-022-24056-1)
 
-  * Estimating Parallel Processing in a Language Task Using Single-Trial Intracerebral Electroencephalography. **_Psychological Science_ ,**  _28_(4), 414–426. [[doi]](http://doi.org/10.1177/0956797616681296) AS Dubarry, A Llorens, A Trébuchon-Da Fonsesca, R Carron, C Liégeois-Chauvel, C Bénar, F.-X Alario.
+### 2019
 
-  * Technical solutions for simultaneous MEG and SEEG recordings: Towards routine clinical use. _**Physiological Measurement**_ , 38(10), N118–N127. [[doi]](https://doi.org/10.1088/1361-6579/aa7655) Badier, J. M., Dubarry, A. S., Gavaret, M., Chen, S., Trébuchon, A. S., Marquis, P., Regis J., Bartolomei F., Bénar CG, Carron, R.
+- **Cortical dynamics of semantic priming and interference during word production: an intracerebral study**\\
+  Anders R, Llorens A, **Dubarry A-S**, Trébuchon A, Liégeois-Chauvel C, Alario F-X\\
+  *Journal of Cognitive Neuroscience*, 31(7), 978–1001 · [DOI](https://doi.org/10.1162/jocn_a_01406)
 
-  * Simultaneous SEEG-MEG-EEG recordings Overcome the SEEG limited spatial sampling. **_Epilepsy Research_ ,** 128, 68–72. [[doi]](https://doi.org/10.1016/j.eplepsyres.2016.10.013) Gavaret, M., Dubarry, A.S., Carron, R., Bartolomei, F., Trébuchon, A., & Bénar, C.
+- **Grammatical class modulates the (left) inferior frontal gyrus within 100 milliseconds when syntactic context is predictive**\\
+  Strijkers K, Chanoine V, Munding D, **Dubarry A-S**, Trébuchon A, Badier J-M, Alario F-X\\
+  *Scientific Reports*, 9(1), 4830 · [DOI](https://doi.org/10.1038/s41598-019-41376-x)
 
-    
-    
-    2016
+- **Motor resonance during linguistic processing as shown by EEG in a naturalistic VR environment**\\
+  Zappa A, Bolger D, Pergandi J, Mallet P, **Dubarry A-S**, Mestre D, Frenck-Mestre C\\
+  *Brain and Cognition*, 134, 44–57 · [DOI](https://doi.org/10.1016/j.bandc.2019.05.003)
 
-  * Contextual modulation of hippocampal activity during picture naming.  _**Brain and Language**_ , 159, 92–101. [[doi]](https://doi.org/10.1016/j.bandl.2016.05.011) A Llorens, AS Dubarry, A Trébuchon-Da Fonsesca, P Chauvel, F.-X Alario, C Liégeois-Chauvel
+### 2017
 
-  * Response Retrieval and Motor Planning During Typing.  _**Brain and Language**_ , 159, 74–83. [[doi]](https://doi.org/10.1016/j.bandl.2016.05.012) S Pinet, AS Dubarry, F.-X Alario
+- **Estimating parallel processing in a language task using single-trial intracerebral electroencephalography**\\
+  **Dubarry A-S**, Llorens A, Trébuchon-Da Fonseca A, Carron R, Liégeois-Chauvel C, Bénar CG, Alario F-X\\
+  *Psychological Science*, 28(4), 414–426 · [DOI](https://doi.org/10.1177/0956797616681296)
 
-  * MEG studies of word production: What next? ** _Language, Cognition and Neuroscience_** , 1–4. [[doi]](https://doi.org/10.1080/23273798.2016.1153117) D Munding, AS Dubarry, F.-X Alario.
+- **Technical solutions for simultaneous MEG and SEEG recordings: towards routine clinical use**\\
+  Badier J-M, **Dubarry A-S**, Gavaret M, Chen S, Trébuchon A-S, Marquis P, Régis J, Bartolomei F, Bénar CG, Carron R\\
+  *Physiological Measurement*, 38(10), N118–N127 · [DOI](https://doi.org/10.1088/1361-6579/aa7655)
 
-  * Sequential processing during noun phrase production. ** _Cognition_** , 146, 90–99. [[doi]](https://doi.org/10.1016/j.cognition.2015.09.002) A Bürki, J Sadat, AS Dubarry, F.-X Alario. Cognition. 146, pp90-99
+- **Simultaneous SEEG-MEG-EEG recordings overcome the SEEG limited spatial sampling**\\
+  Gavaret M, **Dubarry A-S**, Carron R, Bartolomei F, Trébuchon A, Bénar CG\\
+  *Epilepsy Research*, 128, 68–72 · [DOI](https://doi.org/10.1016/j.eplepsyres.2016.10.013)
 
-    
-    
-    2015
+### 2016
 
-  * On the cortical dynamics of word production: a review of the MEG evidence. ** _Language, Cognition and Neuroscience_** , 31(4), 441–462[ [doi]](https://doi.org/10.1080/23273798.2015.1071857) D Munding, AS Dubarry, F.-X Alario.
+- **Contextual modulation of hippocampal activity during picture naming**\\
+  Llorens A, **Dubarry A-S**, Trébuchon-Da Fonseca A, Chauvel P, Alario F-X, Liégeois-Chauvel C\\
+  *Brain and Language*, 159, 92–101 · [DOI](https://doi.org/10.1016/j.bandl.2016.05.011)
 
-    
-    
-    2014
+- **Response retrieval and motor planning during typing**\\
+  Pinet S, **Dubarry A-S**, Alario F-X\\
+  *Brain and Language*, 159, 74–83 · [DOI](https://doi.org/10.1016/j.bandl.2016.05.012)
 
-  * Simultaneous recording of MEG, EEG and intracerebral EEG during visual stimulation: from feasibility to single-trial analysis. _**Neuroimage**_. Vol. 99, pp. 548–558. [[doi]](https://doi.org/10.1016/j.neuroimage.2014.05.055) AS Dubarry, JM Badier, M Gavaret, F Bartolomei, R Carron, C Liégeois-Chauvel, A Trébuchon-Da Fonsesca, J Régis, P Chauvel, F.-X Alario, C Bénar.
+- **MEG studies of word production: what next?**\\
+  Munding D, **Dubarry A-S**, Alario F-X\\
+  *Language, Cognition and Neuroscience*, 1–4 · [DOI](https://doi.org/10.1080/23273798.2016.1153117)
 
-  * Cephalic aura after frontal lobe resection.  _**Journal of Clinical Neuroscience : Official Journal of the Neurosurgical Society of Australasia**_ , 2013–2015.[ [doi] ](https://doi.org/10.1016/j.jocn.2013.11.024)Kakisaka Y, Jehi L, Alkawadri R, Wang ZI, Enatsu R, Mosher JC, Dubarry AS, Alexopoulos AV, Burgess RC.
+- **Sequential processing during noun phrase production**\\
+  Bürki A, Sadat J, **Dubarry A-S**, Alario F-X\\
+  *Cognition*, 146, 90–99 · [DOI](https://doi.org/10.1016/j.cognition.2015.09.002)
 
-    
-    
-    2013
+### 2015
 
-  * Magnetoencephalography correlate of EEG POSTS (positive occipital sharp transients of sleep).  _**Journal of Clinical Neurophysiology**_ , Vol 3, No 30, pp 235-7. [[doi]](https://doi.org/10.1097/WNP.0b013e31827681a3) Kakisaka Y, Wang ZI, Enatsu R, Dubarry AS, Mosher JC, Alexopoulos AV, Burgess RC.
+- **On the cortical dynamics of word production: a review of the MEG evidence**\\
+  Munding D, **Dubarry A-S**, Alario F-X\\
+  *Language, Cognition and Neuroscience*, 31(4), 441–462 · [DOI](https://doi.org/10.1080/23273798.2015.1071857)
 
-  * Sensitivity of scalp 10-20 EEG and magnetoencephalography. **_Epileptic Disorder_** ,Vol 1 No 15, pp 27-31. [[doi]](https://doi.org/10.1684/epd.2013.0554) Kakisaka Y, Alkawadri R, Wang ZI, Enatsu R, Mosher JC, Dubarry AS, Alexopoulos AV, Burgess RC.
+### 2014
 
-  * Magnetoencephalography reveals a unique neurophysiological profile of focal-onset epileptic spasms. _**The Tohoku Journal of Experimental** Medicine_, _229_(2), 147–51. [[doi]](https://doi.org/10.1620/tjem.229.147) Kakisaka Y, Gupta A, Enatsu R, Wang ZI, Alexopoulos AV, Mosher JC, Dubarry AS, Hino-Fukuyo N, Burgess RC.
+- **Simultaneous recording of MEG, EEG and intracerebral EEG during visual stimulation: from feasibility to single-trial analysis**\\
+  **Dubarry A-S**, Badier J-M, Gavaret M, Bartolomei F, Carron R, Liégeois-Chauvel C, Trébuchon-Da Fonseca A, Régis J, Chauvel P, Alario F-X, Bénar CG\\
+  *NeuroImage*, 99, 548–558 · [DOI](https://doi.org/10.1016/j.neuroimage.2014.05.055)
 
-  * Utility of temporally-extended signal space separation algorithm for magnetic noise from VNS. _**Clinical Neurophysiology**_ ,Vol 7, No 124, pp 1277-82. [[doi]](https://doi.org/10.1016/j.clinph.2012.03.082) Kakisaka Y, Mosher JC, Wang ZI, Jin K, Dubarry AS, Alexopoulos AV, Burgess RC.
+- **Cephalic aura after frontal lobe resection**\\
+  Kakisaka Y, Jehi L, Alkawadri R, Wang ZI, Enatsu R, Mosher JC, **Dubarry A-S**, Alexopoulos AV, Burgess RC\\
+  *Journal of Clinical Neuroscience*, 2013–2015 · [DOI](https://doi.org/10.1016/j.jocn.2013.11.024)
 
-    
-    
-    2012
+### 2013
 
-  * Magnetoencephalography in fronto-parietal opercular epilepsy. _**Epilepsy research**_ , vol. 102, no. 1–2, pp. 71–7. Y Kakisaka, M Iwasaki, AV Alexopoulos, R Enatsu, K Jin, ZI Wang, JC Mosher, A.-S. Dubarry, D**.** R. Nair, and R. C. Burgess.
+- **Magnetoencephalography correlate of EEG POSTS (positive occipital sharp transients of sleep)**\\
+  Kakisaka Y, Wang ZI, Enatsu R, **Dubarry A-S**, Mosher JC, Alexopoulos AV, Burgess RC\\
+  *Journal of Clinical Neurophysiology*, 30(3), 235–237 · [DOI](https://doi.org/10.1097/WNP.0b013e31827681a3)
 
-  * Clinical evidence for the utility of movement compensation algorithm in magnetoencephalography: successful localization during focal seizure. **_Epilepsy Research,_** vol. 101(1-2):191-6. Kakisaka Y, Wang ZI, Mosher JC, Dubarry AS, Alexopoulos AV, Enatsu R, Kotagal P, Burgess RC.
+- **Sensitivity of scalp 10-20 EEG and magnetoencephalography**\\
+  Kakisaka Y, Alkawadri R, Wang ZI, Enatsu R, Mosher JC, **Dubarry A-S**, Alexopoulos AV, Burgess RC\\
+  *Epileptic Disorders*, 15(1), 27–31 · [DOI](https://doi.org/10.1684/epd.2013.0554)
 
-    
-    
-    2011
+- **Magnetoencephalography reveals a unique neurophysiological profile of focal-onset epileptic spasms**\\
+  Kakisaka Y, Gupta A, Enatsu R, Wang ZI, Alexopoulos AV, Mosher JC, **Dubarry A-S**, Hino-Fukuyo N, Burgess RC\\
+  *The Tohoku Journal of Experimental Medicine*, 229(2), 147–151 · [DOI](https://doi.org/10.1620/tjem.229.147)
 
-  * Different cortical involvement pattern of generalized and localized spasms: a MEG study._**Epilepsy Behavior**_ , Vol 3, No 22, pp. 599-601. Kakisaka Y, Gupta A, Wang ZI, **Dubarry AS** , Alexopoulos AV, Mosher JC, Burgess RC.
+- **Utility of temporally-extended signal space separation algorithm for magnetic noise from VNS**\\
+  Kakisaka Y, Mosher JC, Wang ZI, Jin K, **Dubarry A-S**, Alexopoulos AV, Burgess RC\\
+  *Clinical Neurophysiology*, 124(7), 1277–1282 · [DOI](https://doi.org/10.1016/j.clinph.2012.03.082)
 
-    
-    
-    2010
+### 2012
 
-  * Early brain-body impact of emotional arousal.  _**Frontiers in Human Neuroscience**_ , Vol 4, No. 33. D’Hondt, M. Lassonde, O.Collignon, AS Dubarry, M. Robert, S. Rigoulot, J. Honoré, F.Lepore and H. Sequeira.
+- **Magnetoencephalography in fronto-parietal opercular epilepsy**\\
+  Kakisaka Y, Iwasaki M, Alexopoulos AV, Enatsu R, Jin K, Wang ZI, Mosher JC, **Dubarry A-S**, Nair DR, Burgess RC\\
+  *Epilepsy Research*, 102(1–2), 71–77
 
-    
-    
-    2009
+- **Clinical evidence for the utility of movement compensation algorithm in magnetoencephalography: successful localization during focal seizure**\\
+  Kakisaka Y, Wang ZI, Mosher JC, **Dubarry A-S**, Alexopoulos AV, Enatsu R, Kotagal P, Burgess RC\\
+  *Epilepsy Research*, 101(1–2), 191–196
 
-  * Oscillatory activity in parietal and dorsolateral prefrontal cortex during retention in visual short-term memory: Additive effects of spatial attention and memory load. **Human Brain Mapping Proceedings** , Vol. 30, pp. 3378-3392. S Grimault, N Robitaille, C Grova, J.-M Lina, AS Dubarry, P Jolicoeur.
+### 2011
 
-    
-    
-    2008
+- **Different cortical involvement pattern of generalized and localized spasms: a MEG study**\\
+  Kakisaka Y, Gupta A, Wang ZI, **Dubarry A-S**, Alexopoulos AV, Mosher JC, Burgess RC\\
+  *Epilepsy & Behavior*, 22(3), 599–601
 
-  * Movement irregularities in atypical Parkinsonian syndromes._**Parkinsonism & Related Disorders**_, Vol. 15, No. 7, pp. 542-545. M Philibert, F Richer, P J Blanchet, S. Chouinard, AS Dubarry, E Fimbel.
+### 2010
 
-    
-    
-    2003
+- **Early brain-body impact of emotional arousal**\\
+  D’Hondt F, Lassonde M, Collignon O, **Dubarry A-S**, Robert M, Rigoulot S, Honoré J, Lepore F, Sequeira H\\
+  *Frontiers in Human Neuroscience*, 4, 33
 
-  * Event Identification in Movement Recordings by Means of Qualitative Patterns. _**Neuroinformatics**_ , Vol. 1, No. 3, pp. 239-258. E Fimbel, AS Dubarry, M Philibert; A Beuter.
+### 2009
 
-# Book chapters
-    
-    
-    2007
+- **Oscillatory activity in parietal and dorsolateral prefrontal cortex during retention in visual short-term memory: additive effects of spatial attention and memory load**\\
+  Grimault S, Robitaille N, Grova C, Lina J-M, **Dubarry A-S**, Jolicoeur P\\
+  *Human Brain Mapping*, 30, 3378–3392
 
-  * Visual spatial attention and visual short-term memory: Electro-magnetic explorations of mind. _**In Coltheart, V. (Ed.), Tutorials in visual cognition. Hove, UK: Psychology Press.** _Jolicoeur, P, Dell’Acqua, R, Brisson, B, Robitaille, N, Sauvé, K, Leblanc, E, Prime, D, Grimault, S, Marois, R, Sessa, P, Grova, C, Lina, JM, & Dubarry, AS
+### 2008
+
+- **Movement irregularities in atypical Parkinsonian syndromes**\\
+  Philibert M, Richer F, Blanchet PJ, Chouinard S, **Dubarry A-S**, Fimbel E\\
+  *Parkinsonism & Related Disorders*, 15(7), 542–545
+
+### 2003
+
+- **Event identification in movement recordings by means of qualitative patterns**\\
+  Fimbel E, **Dubarry A-S**, Philibert M, Beuter A\\
+  *Neuroinformatics*, 1(3), 239–258
+
+## Book chapters
+
+### 2023
+
+- **What are the promises and challenges of simultaneous MEG and intracranial recordings?**\\
+  **Dubarry A-S**, Mosher JC, Dalal SS, Bénar CG\\
+  In: Axmacher N (ed.), *Intracranial EEG*, 199–216. Springer, Cham · [DOI](https://doi.org/10.1007/978-3-031-20910-9_13)
+
+### 2007
+
+- **Visual spatial attention and visual short-term memory: electro-magnetic explorations of mind**\\
+  Jolicoeur P, Dell’Acqua R, Brisson B, Robitaille N, Sauvé K, Leblanc É, Prime D, Grimault S, Marois R, Sessa P, Grova C, Lina J-M, **Dubarry A-S**\\
+  In: Coltheart V (ed.), *Tutorials in Visual Cognition*. Psychology Press, Hove, UK
