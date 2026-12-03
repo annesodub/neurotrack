@@ -72,7 +72,7 @@
       url: "https://www.neurotrack.fr/wp-content/uploads/2026/05/JMLina.wav"
   organisers: "A.-Sophie Dubarry"
 
-- date: 2026-04-02          # original page said "Mardi 2 avril" — 2 April 2026 is a Thursday
+- date: 2026-04-02
   time: "14h"
   room: "Salle Colette, CRPN"
   speakers: "Jean-Luc Blanc"
@@ -83,7 +83,7 @@
       url: "/assets/docs/IntroHPCvf.pdf"
   organisers: "A.-Sophie Dubarry"
 
-- date: 2026-01-26          # original page said "Jeudi 26 janvier" — 26 January 2026 is a Monday
+- date: 2026-01-26
   time: "14h"
   room: "Salle Colette, CRPN"
   speakers: "Dewmith Weerasena & A.-Sophie Dubarry"
