@@ -1,0 +1,42 @@
+title: "A.-Sophie Dubarry"
+subtitle: "Research Engineer PhD — Neurophysiology (EEG, MEG, SEEG)"
+description: >
+  Personal site of Anne-Sophie Dubarry, CNRS research engineer at the Centre de
+  Recherche en Psychologie et Neurosciences (UMR 7077), developing methods and
+  tools to analyse neurophysiological data: intracerebral EEG, surface EEG and MEG.
+
+url: "https://annesodub.github.io"
+baseurl: "/neurotrack"
+
+# Build settings
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  parse_block_html: true
+permalink: pretty
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Default layouts
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+  - scope:
+      path: "index.md"
+    values:
+      layout: home
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .jekyll-cache
+  - node_modules
+  - README.md

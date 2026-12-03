@@ -1,0 +1,64 @@
+# A.-Sophie Dubarry — personal website
+
+Source for the personal website of **Anne-Sophie Dubarry**, CNRS research engineer
+(Centre de Recherche en Psychologie et Neurosciences, UMR 7077). Migrated from a
+WordPress site ([neurotrack.fr](https://www.neurotrack.fr)) to a static
+[Jekyll](https://jekyllrb.com) site deployed on
+[GitHub Pages](https://pages.github.com).
+
+The visual style (Roboto Condensed, light-grey background, dark navigation bar) is
+reproduced from the original site.
+
+---
+
+## How deployment works
+
+Push any change to the `main` branch → GitHub Actions builds the site → it goes live
+a couple of minutes later. You do **not** need to build locally to publish content —
+edit a file, commit, push.
+
+---
+
+## Editing content
+
+Every page lives at the site root as a Markdown file with a small YAML header
+(`title`, `description`, `permalink`):
+
+| Page              | File                          |
+| ----------------- | ----------------------------- |
+| Introduction      | `index.md`                    |
+| MIA               | `mia.md`, `mia/*.md`          |
+| Lab               | `lab.md`, `lab/**/*.md`       |
+| Resources         | `resources.md`                |
+| Publications      | `publications.md`             |
+
+- **Navigation menu**: `_data/navigation.yml`
+- **Site-wide details** (contact, logo, affiliation): `_data/site.yml`
+- **Images**: `assets/images/`
+- **PDF / slides**: `assets/docs/`
+
+---
+
+## Running locally
+
+```sh
+bundle install
+bundle exec jekyll serve
+```
+
+Then open <http://localhost:4000>.
+
+---
+
+## Structure
+
+```
+_config.yml            Jekyll configuration
+_data/                 site.yml, navigation.yml
+_layouts/              default, page, home
+_includes/             header, footer
+assets/css/style.css   design system (reproduces the neurotrack.fr look)
+assets/js/nav.js       responsive dropdown navigation
+assets/images/         images
+assets/docs/           slides and PDF documents
+```
