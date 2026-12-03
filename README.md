@@ -27,7 +27,7 @@ Every page lives at the site root as a Markdown file with a small YAML header
 | Page              | File                          |
 | ----------------- | ----------------------------- |
 | Introduction      | `index.md`                    |
-| MIA               | `mia.md`, `mia/*.md`          |
+| MIA               | `mia.md` (links to the MIA site) |
 | Lab               | `lab.md`, `lab/**/*.md`       |
 | Resources         | `resources.md`                |
 | Publications      | `publications.md`             |
