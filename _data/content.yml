@@ -1,0 +1,59 @@
+# Home page content — edit text here; layout lives in _layouts/home.html
+
+hero:
+  name: "Anne-Sophie Dubarry"
+  suffix: "PhD"
+  position: "Associate CNRS Research Engineer"
+  lab: "Centre de Recherche en Psychologie et Neurosciences (UMR 7077)"
+  lab_url: "https://crpn.univ-amu.fr/"
+  institution: "CNRS & Aix-Marseille Université · ILCB"
+  location: "Marseille, France"
+  photo: "/assets/images/moi-copy-1024x871.jpg"
+  links:
+    - label: "Publications"
+      url: "/publications/"
+    - label: "MIA toolbox"
+      url: "/mia/"
+    - label: "CRPN DataClub"
+      url: "/lab/eeg/crpn-dataclub/"
+
+about: |
+  I am a CNRS research engineer at the [Centre de Recherche en Psychologie et Neurosciences](https://crpn.univ-amu.fr/) (UMR 7077) in Marseille. I develop methods and tools to analyse neurophysiological data: intracerebral EEG, surface EEG and MEG.
+
+  I like to address engineering and methodological challenges in close collaboration with neurologists, researchers in cognition, psychology and neuroscience, students and post-docs.
+
+expertise:
+  - "Intracerebral EEG (SEEG)"
+  - "Surface EEG"
+  - "MEG"
+  - "Analysis methods & open-source tools"
+
+roles:
+  - role: "Vice Chair"
+    organisation: "EEG101"
+    detail: "COST Action CA24148 — Fundamentals of Open & Rigorous EEG Science"
+    logo: "/assets/images/logos/eeg101.png"
+    url: "https://www.eeg101.eu/coordination/"
+  - role: "Co-president"
+    organisation: "CuttingEEG"
+    detail: "CuttingEEG association · since 2020"
+    logo: "/assets/images/logos/cuttingeeg.png"
+    url: "https://cuttingeeg.org/"
+
+affiliations:
+  - name: "CNRS"
+    logo: "/assets/images/logos/cnrs.svg"
+    height: 60
+    url: "https://www.cnrs.fr/"
+  - name: "Centre de Recherche en Psychologie et Neurosciences (CRPN)"
+    logo: "/assets/images/logos/crpn.png"
+    height: 56
+    url: "https://crpn.univ-amu.fr/"
+  - name: "Aix-Marseille Université"
+    logo: "/assets/images/logos/amu.png"
+    height: 44
+    url: "https://www.univ-amu.fr/"
+  - name: "Institute of Language, Communication and the Brain (ILCB)"
+    logo: "/assets/images/logos/ilcb.png"
+    height: 42
+    url: "https://www.ilcb.fr/"

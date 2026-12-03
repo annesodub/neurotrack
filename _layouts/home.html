@@ -1,11 +1,96 @@
 ---
 layout: default
 ---
+{%- assign c = site.data.content -%}
+{%- assign s = site.data.site -%}
 
 <article class="entry entry--home">
   <div class="grid-container">
-    <div class="entry-content">
-      {{ content }}
-    </div>
+
+    <!-- Profile header -->
+    <header class="hero">
+      <img class="hero__photo" src="{{ c.hero.photo | relative_url }}" alt="Portrait of {{ c.hero.name }}">
+
+      <div class="hero__body">
+        <h1 class="hero__name">{{ c.hero.name }}{% if c.hero.suffix %}<span class="hero__suffix">, {{ c.hero.suffix }}</span>{% endif %}</h1>
+        <p class="hero__position">{{ c.hero.position }}</p>
+        <p class="hero__affiliation">
+          <a href="{{ c.hero.lab_url }}" target="_blank" rel="noopener">{{ c.hero.lab }}</a><br>
+          {{ c.hero.institution }}
+        </p>
+
+        <ul class="hero__contact">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            <a href="mailto:{{ s.email }}">{{ s.email }}</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z" fill="currentColor"/></svg>
+            <a href="tel:{{ s.phone | remove: ' ' | remove: '(0)' }}">{{ s.phone }}</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.5" fill="currentColor"/></svg>
+            {{ c.hero.location }}
+          </li>
+        </ul>
+
+        {% if c.hero.links %}
+        <p class="hero__links">
+          {% for link in c.hero.links %}
+          <a class="btn{% if forloop.first %} btn--primary{% endif %}" href="{{ link.url | relative_url }}">{{ link.label }}</a>
+          {% endfor %}
+        </p>
+        {% endif %}
+      </div>
+    </header>
+
+    <!-- About -->
+    <section class="home-section">
+      <h2 class="section-label">About</h2>
+      <div class="home-section__text">{{ c.about | markdownify }}</div>
+
+      {% if c.expertise %}
+      <ul class="tags" aria-label="Expertise">
+        {% for tag in c.expertise %}<li class="tag">{{ tag }}</li>{% endfor %}
+      </ul>
+      {% endif %}
+    </section>
+
+    <!-- Community roles -->
+    {% if c.roles %}
+    <section class="home-section">
+      <h2 class="section-label">Community roles</h2>
+      <div class="role-grid">
+        {% for r in c.roles %}
+        <a class="role-card" href="{{ r.url }}" target="_blank" rel="noopener">
+          <img class="role-card__logo" src="{{ r.logo | relative_url }}" alt="{{ r.organisation }} logo">
+          <span class="role-card__body">
+            <span class="role-card__role">{{ r.role }}</span>
+            <span class="role-card__org">{{ r.organisation }}</span>
+            <span class="role-card__detail">{{ r.detail }}</span>
+          </span>
+        </a>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    <!-- Affiliations -->
+    {% if c.affiliations %}
+    <section class="home-section home-section--affiliations">
+      <h2 class="section-label">Affiliations</h2>
+      <ul class="affiliations">
+        {% for a in c.affiliations %}
+        <li>
+          <a href="{{ a.url }}" target="_blank" rel="noopener" title="{{ a.name }}">
+            <img src="{{ a.logo | relative_url }}" alt="{{ a.name }}"{% if a.height %} style="--logo-h: {{ a.height }}px"{% endif %}>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
+    {{ content }}
   </div>
 </article>
