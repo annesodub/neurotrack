@@ -32,6 +32,9 @@ Every page lives at the site root as a Markdown file with a small YAML header
 | Resources         | `resources.md`                |
 | Publications      | `publications.md`             |
 
+- **CRPN DataClub sessions**: `_data/crpn_dataclub.yml` — copy the template at the top
+  of the file; sessions are sorted by date and all rendered with the same layout
+  (`_includes/seminar-card.html`)
 - **Navigation menu**: `_data/navigation.yml`
 - **Site-wide details** (contact, logo, affiliation): `_data/site.yml`
 - **Images**: `assets/images/`

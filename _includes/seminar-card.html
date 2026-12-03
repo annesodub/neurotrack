@@ -1,0 +1,43 @@
+{%- assign s = include.seminar -%}
+{%- assign fr_days = "Dimanche,Lundi,Mardi,Mercredi,Jeudi,Vendredi,Samedi" | split: "," -%}
+{%- assign fr_months = "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre" | split: "," -%}
+{%- assign wday = s.date | date: "%w" | plus: 0 -%}
+{%- assign mon = s.date | date: "%-m" | minus: 1 -%}
+<article class="seminar{% if s.poster %} seminar--with-poster{% endif %}">
+  <div class="seminar__body">
+    <p class="seminar__meta">
+      <time datetime="{{ s.date | date: '%Y-%m-%d' }}">{{ fr_days[wday] }} {{ s.date | date: "%-d" }} {{ fr_months[mon] }} {{ s.date | date: "%Y" }}</time>
+      {%- if s.time %} · {{ s.time }}{% endif -%}
+      {%- if s.room %} · {{ s.room }}{% endif %}
+    </p>
+
+    <h3 class="seminar__title">{{ s.title }}</h3>
+
+    <p class="seminar__speakers">
+      <strong>{{ s.speakers }}</strong>{% if s.affiliation %} — {{ s.affiliation | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% endif %}
+    </p>
+
+    {% if s.abstract %}
+    <div class="seminar__abstract">{{ s.abstract | markdownify }}</div>
+    {% endif %}
+
+    {% if s.links %}
+    <p class="seminar__links">
+      {% for link in s.links %}
+      {%- if link.url contains "://" %}{% assign href = link.url %}{% else %}{% assign href = link.url | relative_url %}{% endif -%}
+      <a class="seminar__link" href="{{ href }}" target="_blank" rel="noopener">{{ link.label }}</a>
+      {% endfor %}
+    </p>
+    {% endif %}
+
+    {% if s.organisers %}
+    <p class="seminar__organisers">Organisé par {{ s.organisers }}</p>
+    {% endif %}
+  </div>
+
+  {% if s.poster %}
+  <a class="seminar__poster" href="{{ s.poster | relative_url }}" target="_blank" rel="noopener" aria-label="Affiche : {{ s.title | escape }}">
+    <img src="{{ s.poster | relative_url }}" alt="Affiche du CRPN DataClub — {{ s.title | escape }}" loading="lazy">
+  </a>
+  {% endif %}
+</article>

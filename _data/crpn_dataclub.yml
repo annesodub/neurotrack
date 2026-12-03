@@ -1,0 +1,102 @@
+# CRPN DataClub sessions — newest first is automatic (sorted by date).
+#
+# Template (copy and fill in; remove optional fields you don't need):
+#
+# - date: 2026-12-10              # YYYY-MM-DD — weekday is computed automatically
+#   time: "16h"
+#   room: "Salle des Voutes, CRPN"
+#   speakers: "First Last"        # several speakers: "First Last & First Last"
+#   affiliation: "Lab, University" # optional
+#   title: "Talk title"
+#   abstract: >                   # optional, Markdown allowed
+#     One or more paragraphs.
+#   links:                        # optional
+#     - label: "Slides"
+#       url: "/assets/docs/file.pdf"
+#   poster: "/assets/images/poster.png"   # optional, portrait poster
+#   organisers: "A.-Sophie Dubarry"
+
+- date: 2026-10-22
+  time: "16h"
+  room: "Salle des Voutes, CRPN"
+  speakers: "David Meunier"
+  affiliation: "Centre IRM – CERIMED, Institut des Neurosciences de la Timone (INT)"
+  title: "Le versioning, c’est quoi ? Pourquoi, comment, et sur quoi ?"
+  abstract: >
+    Suivi d’échanges autour des pratiques et besoins au CRPN.
+  links:
+    - label: "Slides"
+      url: "/assets/docs/Pres_Versionning_dataClub_CRPN_2026.pdf"
+  poster: "/assets/images/CRPN-data-club-poster-2.png"
+  organisers: "A.-Sophie Dubarry, L. Spieser, M. Dieudonné"
+
+- date: 2026-07-02
+  time: "16h"
+  room: "Salle des Voutes, CRPN"
+  speakers: "Daniel Brady"
+  affiliation: "University of Sheffield, [#EEGManyLabs](https://eegmanylabs.org/) initiative"
+  title: "Curating legacy resting-state EEG datasets using RS-BIDSify"
+  abstract: |
+    Effective data curation and large-scale meta-science in neuroimaging depend heavily on standardising data formats across datasets and modalities. While the Brain Imaging Data Structure (BIDS) offers a well-thought-out standard to build upon, converting existing datasets to be BIDS-compliant still requires a lot of effort. I developed RS-BIDSify in order to reduce this effort as part of an #EEGManyLabs initiative to assemble and curate a large database of legacy resting-state EEG data. This is a Python-based tool that directly tackles the conversion bottleneck by automating the transition of legacy resting-state EEG recordings and metadata into fully BIDS-compliant structures.
+
+    This session will begin with a brief introduction to the overarching challenges of legacy data integration, quickly moving into the specific design constraints involved in building an automated conversion pipeline. We will then explore how RS-BIDSify was engineered as a solution to navigate these complexities, followed by a practical presentation demonstrating the software’s workflow in action. Finally, the session will conclude with an open discussion, providing an opportunity for attendees to share feedback, identify common data quirks the pipeline must still adapt to, and help build a development wish-list for future updates.
+  links:
+    - label: "Slides"
+      url: "/assets/docs/EEG101-AMU-presentation_logo.pdf"
+  poster: "/assets/images/CRPN-data-club-724x1024.png"
+  organisers: "A.-Sophie Dubarry, L. Spieser, M. Dieudonné"
+
+- date: 2026-05-28
+  time: "16h"
+  room: "Salle de réunion, 1er étage Ouest, CRPN"
+  speakers: "Laure Spieser & A.-Sophie Dubarry"
+  affiliation: "Équipes SEXH et DI²S²C"
+  title: "Standard BIDS pour les données"
+  links:
+    - label: "Slides"
+      url: "/assets/docs/Presentation-BIDS-CRPN_export.pdf"
+  organisers: "L. Spieser, A.-Sophie Dubarry"
+
+- date: 2026-04-30
+  time: "16h"
+  room: "Salle de réunion, 2e étage Ouest, CRPN"
+  speakers: "Jean-Marc Lina"
+  affiliation: "Pr., Département de Génie Électrique, ÉTS"
+  title: "EEG spectroscopy: revisiting the rhythms of brain sleep"
+  links:
+    - label: "Slides"
+      url: "/assets/docs/JMLina_Marseille_2026.pdf"
+    - label: "Article"
+      url: "https://www.eneuro.org/content/13/2/ENEURO.0235-25.2025/tab-article-info"
+    - label: "Audio"
+      url: "https://www.neurotrack.fr/wp-content/uploads/2026/05/JMLina.wav"
+  organisers: "A.-Sophie Dubarry"
+
+- date: 2026-04-02          # original page said "Mardi 2 avril" — 2 April 2026 is a Thursday
+  time: "14h"
+  room: "Salle Colette, CRPN"
+  speakers: "Jean-Luc Blanc"
+  affiliation: "IR, équipe DISC"
+  title: "Introduction au HPC"
+  links:
+    - label: "Slides"
+      url: "/assets/docs/IntroHPCvf.pdf"
+  organisers: "A.-Sophie Dubarry"
+
+- date: 2026-01-26          # original page said "Jeudi 26 janvier" — 26 January 2026 is a Monday
+  time: "14h"
+  room: "Salle Colette, CRPN"
+  speakers: "Dewmith Weerasena & A.-Sophie Dubarry"
+  affiliation: "avec le soutien de l’équipe DISC"
+  title: "Formation sur le package MNEDISC"
+  organisers: "A.-Sophie Dubarry"
+
+- date: 2025-12-11
+  time: "14h"
+  room: "Salle Colette, CRPN"
+  speakers: "Ali Adeli Koudehi"
+  affiliation: "Post-doctorant, Université de Lorraine"
+  title: "Mesures de couplage phase–amplitude"
+  abstract: >
+    Suivi de l’école PracticalMEEG : présentation de 3 posters.
+  organisers: "A.-Sophie Dubarry"
