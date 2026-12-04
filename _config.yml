@@ -5,8 +5,8 @@ description: >
   Recherche en Psychologie et Neurosciences (UMR 7077), developing methods and
   tools to analyse neurophysiological data: intracerebral EEG, surface EEG and MEG.
 
-url: "https://annesodub.github.io"
-baseurl: "/neurotrack"
+url: "https://www.neurotrack.fr"
+baseurl: ""
 
 # Build settings
 markdown: kramdown

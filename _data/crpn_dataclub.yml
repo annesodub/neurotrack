@@ -69,7 +69,7 @@
     - label: "Article"
       url: "https://www.eneuro.org/content/13/2/ENEURO.0235-25.2025/tab-article-info"
     - label: "Audio"
-      url: "https://www.neurotrack.fr/wp-content/uploads/2026/05/JMLina.wav"
+      url: "/assets/docs/JMLina_Marseille_2026.m4a"
   organisers: "A.-Sophie Dubarry"
 
 - date: 2026-04-02

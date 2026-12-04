@@ -1,8 +1,8 @@
 # A.-Sophie Dubarry — personal website
 
-Source for the personal website of **Anne-Sophie Dubarry**, CNRS research engineer
-(Centre de Recherche en Psychologie et Neurosciences, UMR 7077). Migrated from a
-WordPress site ([neurotrack.fr](https://www.neurotrack.fr)) to a static
+Source for [www.neurotrack.fr](https://www.neurotrack.fr), the personal website of
+**Anne-Sophie Dubarry**, CNRS research engineer (Centre de Recherche en Psychologie
+et Neurosciences, UMR 7077). Migrated from WordPress to a static
 [Jekyll](https://jekyllrb.com) site deployed on
 [GitHub Pages](https://pages.github.com).
 
@@ -16,6 +16,18 @@ reproduced from the original site.
 Push any change to the `main` branch → GitHub Actions builds the site → it goes live
 a couple of minutes later. You do **not** need to build locally to publish content —
 edit a file, commit, push.
+
+### Custom domain
+
+The site is served at **www.neurotrack.fr** (`neurotrack.fr` redirects to it). The
+domain is set in the repository's *Settings → Pages* and recorded in the `CNAME`
+file. DNS (at o2switch) points to GitHub Pages:
+
+| Name                | Type    | Value                                                           |
+| ------------------- | ------- | --------------------------------------------------------------- |
+| `www.neurotrack.fr` | `CNAME` | `annesodub.github.io.`                                          |
+| `neurotrack.fr`     | `A`     | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` |
+| `neurotrack.fr`     | `AAAA`  | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` |
 
 ---
 
